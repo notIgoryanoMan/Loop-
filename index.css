@@ -1,0 +1,1270 @@
+body {
+  background-color: rgb(255, 255, 255);
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    background-image: url(/HTML/loopstudios-landing-page-main/images/desktop/image-hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 5vh;
+    box-sizing: border-box;
+}
+
+.head-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+    padding-top: 2rem;
+    box-sizing: border-box;
+}
+
+.head-nav img {
+    width: 25%;
+    height: auto;
+}
+
+.head-ul {
+    display: flex;
+    flex-direction: row;
+    gap: clamp(0.2vw, 4vw, 5vw);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    appearance: none;
+    cursor: pointer;
+    }
+
+.burger span {
+    display: block;
+    width: 30px;
+    height: 2px;
+    flex-shrink: 0;
+    background-color: white;
+    }
+
+.close-menu {
+    display: none;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+.MobileLogo {
+    display: none;
+    margin-bottom: 15%;
+}
+
+.immersive {
+    border: white solid 0.15em;
+    width: clamp(40vw, 45vw, 46vw);
+    min-width: 43%;
+    height: 55%;
+    margin-top: 20rem;
+    margin-left: 14.9vw;
+    margin-bottom: 2%;
+    padding: 1rem 1.5rem;
+    box-sizing: border-box;
+}
+
+.mobile {
+    display: none;
+}
+
+
+
+
+.VRAndCreations {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+
+.VR {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto;
+    margin-inline: 15% 5%;
+    margin-bottom: 5vw;
+}
+
+.VRpicture {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: flex-start;
+}
+
+.VRpicture img {
+    width: 100%;
+}
+
+
+.interactive {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-self: flex-end;
+    align-items: center;
+    margin-left: -12vw;
+    background-color: #ffffff;
+    width: 100%;
+    max-height: 85%;
+    box-sizing: border-box;
+    padding: clamp(1rem, 3vw, 3rem);
+}
+
+
+
+
+.TwoWords {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 70%;
+    margin-inline: auto;
+    box-sizing: border-box;
+}
+
+.TwoWords a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0.3%;
+    border: 0.12em solid black;
+    height: auto;
+    min-width: 12%;
+    max-width: auto;
+    box-sizing: border-box;
+    border-radius: 0.2rem;
+    text-decoration: none;
+}
+
+.TwoWords a:hover  {
+    background-color: black;
+}
+
+.TwoWords a:hover p {
+    color: white;
+}
+
+
+.TwoWords a p {
+    font-family: "Alata",sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.6rem, 0.75rem, 0.8rem);
+    letter-spacing: 0.3rem;
+    margin-inline: auto;
+    white-space: nowrap;
+    cursor: pointer;
+    color: black;
+}
+
+
+
+
+
+.TwoWords h1 {
+    font-family: "Josefin Sans",sans-serif;
+    font-weight: 300;
+    font-size: 3em;
+}
+
+.Our {
+    display: none;
+}
+
+
+.Creations {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin-inline: 15.5% 15%;
+    row-gap: 2%;
+    column-gap: 2%;
+    margin-top: 2%;
+}
+.Deep a {
+    display: block;
+    position: relative;
+}
+
+
+.Deep a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Deep a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+
+.Night a {
+    display: block;
+    position: relative;
+}
+
+.Night a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Night a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.Soccer a {
+    display: block;
+    position: relative;
+}
+
+.Soccer a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Soccer a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.Grid a {
+    display: block;
+    position: relative;
+}
+
+.Grid a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Grid a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.Above a {
+    display: block;
+    position: relative;
+}
+
+.Above a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Above a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.Pocket a {
+    display: block;
+    position: relative;
+}
+
+.Pocket a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Pocket a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.Curi a {
+    display: block;
+    position: relative;
+}
+
+.Curi a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Curi a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.Fish a {
+    display: block;
+    position: relative;
+}
+
+.Fish a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.Fish a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.CreationsMB {
+    display: none;
+}
+
+
+.Creations img {
+    width: 100%;
+    border-radius: 0.4rem;
+}
+
+
+.Deep {
+    grid-column: 1;
+    grid-row: 1;
+    position: relative;
+}
+
+.Deep p {
+    position: absolute;
+    bottom: 3%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 25%;
+}
+
+
+.Night {
+    grid-column: 2;
+    grid-row: 1;
+    position: relative;
+}
+
+.Night p {
+    position: absolute;
+    bottom: 3%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 25%;
+}
+
+.Soccer {
+    grid-column: 3;
+    grid-row: 1;
+    position: relative;
+}
+
+.Soccer p {
+    position: absolute;
+    bottom: 3%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 65%;
+}
+
+
+.Grid {
+    grid-column: 4;
+    grid-row: 1;
+    position: relative;
+}
+
+.Grid p {
+    position: absolute;
+    bottom: 3%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 25%;
+}
+
+.Above {
+    grid-column: 1;
+    grid-row: 2;
+    position: relative;
+}
+
+.Above p {
+    position: absolute;
+    bottom: 3%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 85%;
+}
+
+
+.Pocket {
+    grid-column: 2;
+    grid-row: 2;
+    position: relative;
+}
+
+.Pocket p {
+    position: absolute;
+    bottom: 3%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 25%;
+}
+
+.Curi {
+    grid-column: 3;
+    grid-row: 2;
+    position: relative;
+}
+
+.Curi p {
+    position: absolute;
+    bottom: 1%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 25%;
+}
+
+
+.Fish {
+    grid-column: 4;
+    grid-row: 2;
+    position: relative;
+}
+
+.Fish p {
+    position: absolute;
+    bottom: 0.5%;
+    left: 15%;
+    color: rgb(222, 221, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 2vw;
+    width: 45%;
+}
+
+footer {
+    display: flex;
+    background-color: black;
+    margin-top: 10%;
+    width: 100%;
+    box-sizing: border-box;
+    padding-block: clamp(0.5rem, 2vw, 0.8rem)
+}
+
+.mainFooter {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    width: 70%;
+    margin-inline: auto;
+    box-sizing: border-box;
+}
+
+.leftSide {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start
+}
+
+.About {
+    display: flex;
+    flex-direction: row;
+    gap: 10%;
+    align-self: flex-start;
+}
+
+.rightSide {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self:normal;
+}
+
+.icons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+    align-self: flex-end;
+    gap: 20%;
+}
+
+.icons a {
+    position: relative;
+    display: inline-block;
+}
+
+.icons a::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    transform: scalex(0);
+    transition: transform 0.3s ease;
+}
+
+.icons a:hover::after {
+    transform: scalex(1);
+}
+
+
+.About a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.About a::after {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    width: 99%;
+    height: 2px;
+    background-color: white;
+    transform: scalex(0);
+    transition: transform 0.3s ease;
+}
+
+.About a:hover::after {
+    transform: scalex(1);
+}
+
+
+
+
+
+
+
+.loop {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+
+
+.rights {
+    display: flex;
+    flex-direction: row;
+    margin-top: auto;
+}
+
+
+
+
+
+
+
+
+/* fonts */
+
+
+.head-ul a  {
+    font-family: "Alata", sans-serif;
+    font-weight: 400;
+    font-size: clamp(16px, 1vw, 1.3rem);
+    color: white;
+    text-decoration: none;
+}
+
+.immersive h1 {
+    color: white;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: clamp(2vw, 4.5vw, 9vw); 
+    line-height: 1.1;
+    margin-top: 0.2em;
+}
+
+
+
+.interactive h1 {
+    font-family: "Josefin Sans", sans-serif;
+    color: black;
+    font-weight: 300;
+    font-size: clamp(1.25rem, 0.8rem + 1.5vw, 2.5rem);
+    width: 85%;
+    margin-inline: auto;
+}
+
+.interactive p {
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 400;
+    color:rgb(136, 138, 143);
+    max-width: 29em;
+    box-sizing: border-box;
+    font-size: clamp(0.1rem, 0.5rem + 0.7vw, 1.3rem);
+    line-height: 1.2;
+    margin-inline: auto;
+    margin-left: 7%;
+}
+
+footer p {
+    color:white
+}
+
+
+.icons img {
+    width: clamp(0.7rem, 0.5rem + 1vw, 1.4rem);
+}
+
+
+.rights p {
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.5rem, 0.3rem + 0.8vw, 0.9rem);
+    white-space: nowrap;
+    color:rgba(224, 221, 221, 0.5)
+}
+
+.loop p {
+    font-family: "Alata", sans-serif;
+    font-weight: 300;
+    font-size: clamp(1.6rem, 0.3rem + 1.1vw, 2rem);
+}
+
+.About p {
+    font-family: "Alata", sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.6rem, 0.2rem + 1vw, 1rem);  
+}
+
+
+@media screen and (max-width: 768px) {
+
+.header {
+    background-image: url(/HTML/loopstudios-landing-page-main/images/mobile/image-hero.jpg);
+    }
+
+    .head-ul {
+        display: none;
+    }
+
+    .head-nav {
+        position: relative;
+    }
+
+
+    .head-nav img {
+        width: 45%;
+        height: auto;
+    }
+
+    .head-ul {
+        display: none;
+        position: absolute;
+        flex-direction: column;
+        top: 100%;
+        right: 0;
+        background-color: black;
+        width: 100%;
+        padding: 5%;
+        box-sizing: border-box;
+    }
+
+    .head-ul.active {
+        display: flex;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+
+    .head-ul li {
+        font-family: "Alata", sans-serif;
+        font-weight: 400;
+        font-size: 0.8em;
+    }
+
+    .immersive {
+        display: flex;
+        justify-content: center;
+        margin-top: auto;
+        margin-bottom: auto;
+        margin-left: 8%;
+        width: 85%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    .immersive h1 {
+    color: white;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 9vw; 
+    line-height: 1.1;
+    margin-top: 0.2em;
+    }
+
+    .immersive h1 {
+        width: 100%;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display:inline;
+    }
+
+
+
+.VR {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    row-gap: 0;
+    margin-inline: auto;
+    width: 80%;
+}
+
+.VRpicture {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+}
+
+.interactive {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+    height: 100%;
+    margin-inline: auto;
+    padding: 0;
+}
+
+
+.interactive p {
+    width: 70vw;
+    font-size: 1rem;
+    margin-inline: auto;
+    margin: 0;
+    margin-top: 5%;
+}
+
+.interactive h1 {
+    font-size: clamp(1.5rem, 1.5rem + 0.5vw, 2rem);
+    width: 14.7rem;
+    margin-inline: auto;
+    margin: 0;
+}
+
+
+.TwoWords  {
+    display: none;
+}
+
+
+.Our {
+    display: flex;
+    justify-content: center;
+    font-family: "Josefin Sans",sans-serif;
+    font-weight: 300;
+    font-size: clamp(8vw, 8.5vw, 8.6vw);
+}
+
+.Creations {
+    display: none;
+}
+
+.CreationsMB {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 2%;
+    column-gap: 2%;
+    margin-bottom: 19%;
+    margin-inline: auto;
+    width: 80%;
+}
+
+
+.CreationsMB img {
+    max-width: 100%;
+}
+
+.DeepMB {
+    grid-column: 1;
+    grid-row: 1;
+    position: relative;
+}
+
+.DeepMB p {
+    position: absolute;
+    bottom: 15%;
+    left: 5%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 4.5vw;
+    width: 15%;
+}
+
+
+.NightMB {
+    grid-column: 1;
+    grid-row: 2;
+    position: relative;
+}
+
+.NightMB p {
+    position: absolute;
+    bottom: 2%;
+    left: 5%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5vw;
+    width: 15%;
+}
+
+.SoccerMB {
+    grid-column: 1;
+    grid-row: 3;
+    position: relative;
+}
+
+.SoccerMB p {
+    position: absolute;
+    bottom: 3%;
+    left: 5%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5.5vw;
+    width: 40%;
+}
+
+
+.GridMB {
+    grid-column: 1;
+    grid-row: 4;
+    position: relative;
+}
+
+.GridMB p {
+    position: absolute;
+    bottom: 4%;
+    left: 4%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5vw;
+    width: 15%;
+}
+
+.AboveMB {
+    grid-column: 1;
+    grid-row: 5;
+    position: relative;
+}
+
+.AboveMB p {
+    position: absolute;
+    bottom: 3%;
+    left: 7%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5.5vw;
+    width: 45%;
+}
+
+
+.PocketMB {
+    grid-column: 1;
+    grid-row: 6;
+    position: relative;
+}
+
+.PocketMB p {
+    position: absolute;
+    bottom: 15%;
+    left: 5%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5vw;
+    width: 25%;
+}
+
+.CuriMB {
+    grid-column: 1;
+    grid-row: 7;
+    position: relative;
+}
+
+.CuriMB p {
+    position: absolute;
+    bottom: 22%;
+    left: 5%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5.5vw;
+    width: 25%;
+}
+
+
+.FishMB {
+    grid-column: 1;
+    grid-row: 8;
+    position: relative;
+}
+
+.FishMB p {
+    position: absolute;
+    bottom: 0.5%;
+    left: 4%;
+    color: rgb(224, 223, 224);
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: 5.5vw;
+    width: 45%;
+}
+
+.MobileAll {
+    grid-column: 1;
+    grid-row: 9;
+    display: flex;
+    justify-content: center;
+}
+
+.MobileAll a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 75%;
+    width: 50%;
+    border: 0.15rem solid black;
+    margin-inline: auto;
+    text-decoration: none;
+}
+
+.MobileAll p {
+    font-family: Josefin Sans, sans-serif;
+    font-weight: 400;
+    font-size: 1em;
+    letter-spacing: 0.2rem;
+    margin-inline: auto;
+}
+
+.MobileAll a:hover  {
+    background-color: black;
+}
+
+.MobileAll a:hover p {
+    color: white;
+}
+
+
+.MobileAll a p {
+    font-family: "Alata",sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.6rem, 0.75rem, 0.8rem);
+    letter-spacing: 0.3rem;
+    margin-inline: auto;
+    white-space: nowrap;
+    cursor: pointer;
+    color: black;
+}
+
+
+.DeepMB a {
+    display: block;
+    position: relative;
+}
+
+.DeepMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.DeepMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.NightMB a {
+    display: block;
+    position: relative;
+}
+
+.NightMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.NightMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.SoccerMB a {
+    display: block;
+    position: relative;
+}
+
+.SoccerMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.SoccerMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.GridMB a {
+    display: block;
+    position: relative;
+}
+
+.GridMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.GridMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.AboveMB a {
+    display: block;
+    position: relative;
+}
+
+.AboveMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.AboveMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.PocketMB a {
+    display: block;
+    position: relative;
+}
+
+.PocketMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.PocketMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.CuriMB a {
+    display: block;
+    position: relative;
+}
+
+.CuriMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.CuriMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.FishMB a {
+    display: block;
+    position: relative;
+}
+
+.FishMB a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0);
+    transition: background-color 0.3s ease;
+}
+
+.FishMB a:hover::after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+
+
+.mainFooter {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 70%;
+    margin-inline: auto;
+    align-items: center;
+}
+
+
+
+.About {
+    flex-direction: column;
+    align-self: center;
+    gap: 0;
+}
+
+
+.leftSide {
+    align-items: center;
+    flex-direction: column;
+    align-self: center;
+}
+
+
+.rightSide {
+    margin-top: 5%;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+}
+
+.loop p {
+    font-size: 1.5rem;
+}
+
+.icons {
+    flex-direction: row;
+    justify-content: space-around;
+    align-self: center;
+    align-items: flex-start;
+    gap: 10%;
+    margin-top: 5%;
+    margin-right: 8%;
+    align-items: center;
+}
+
+
+
+
+.About p {
+    font-size: 0.6rem;
+}
+
+.rights {
+    width: 80%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    margin-top: 3%;
+}
+
+
+.close-menu {
+    display:inline-block;
+}
+
+.MobileLogo {
+    display: inline-block;
+}
+
+}
+
