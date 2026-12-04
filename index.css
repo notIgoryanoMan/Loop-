@@ -708,7 +708,7 @@ footer p {
 @media screen and (max-width: 768px) {
 
 .header {
-    background-image: url(image-hero.jpg);
+    background-image: url(image-hero-mobile.jpg);
     }
 
     .head-ul {
