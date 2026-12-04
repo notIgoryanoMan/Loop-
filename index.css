@@ -217,6 +217,11 @@ body {
     column-gap: 2%;
     margin-top: 2%;
 }
+
+.CreationsMB{
+  display: none;
+}
+
 .Deep a {
     display: block;
     position: relative;
