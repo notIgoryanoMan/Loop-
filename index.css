@@ -708,7 +708,7 @@ footer p {
 @media screen and (max-width: 768px) {
 
 .header {
-    background-image: url(/HTML/loopstudios-landing-page-main/images/mobile/image-hero.jpg);
+    background-image: url(image-hero.jpg);
     }
 
     .head-ul {
